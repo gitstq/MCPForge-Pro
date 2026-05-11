@@ -1,0 +1,9 @@
+# MCPForge-Pro - Advanced MCP Server Debug, Test & Analysis Engine
+# 高级MCP服务器调试测试分析引擎
+# Zero dependencies - Pure Python 3.8+
+
+# 本项目采用零依赖设计，仅使用Python标准库
+# 无需安装任何第三方包
+
+# Python版本要求
+# python>=3.8

@@ -1,0 +1,45 @@
+[
+  {
+    "method": "initialize",
+    "params": {
+      "protocolVersion": "2024-11-05",
+      "capabilities": {},
+      "clientInfo": {
+        "name": "mcpforge-pro",
+        "version": "1.0.0"
+      }
+    }
+  },
+  {
+    "method": "tools/list",
+    "params": {}
+  },
+  {
+    "method": "resources/list",
+    "params": {}
+  },
+  {
+    "method": "prompts/list",
+    "params": {}
+  },
+  {
+    "method": "tools/call",
+    "params": {
+      "name": "echo",
+      "arguments": {
+        "message": "Hello, MCPForge-Pro!"
+      }
+    }
+  },
+  {
+    "method": "tools/call",
+    "params": {
+      "name": "calculate",
+      "arguments": {
+        "a": 10,
+        "b": 20,
+        "operation": "add"
+      }
+    }
+  }
+]
